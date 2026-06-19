@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greystone Café</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__logo">Greystone</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Est. 2018 &mdash; Mumbai</p>
+      <h1 class="hero__heading">
+        Silence.<br />
+        <em>Serve.</em><br />
+        Sip.
+      </h1>
+      <p class="hero__sub">A minimal space for unhurried mornings and quiet afternoons.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">View Menu</a>
+        <a href="#reserve" class="btn btn--ghost">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero__hours">
+      <div class="hours-item">
+        <span class="hours-label">Mon – Fri</span>
+        <span class="hours-value">7:00 – 21:00</span>
+      </div>
+      <div class="hours-item">
+        <span class="hours-label">Sat – Sun</span>
+        <span class="hours-value">8:00 – 22:00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER STRIP -->
+  <div class="strip">
+    <span>Specialty Coffee</span>
+    <span class="dot">·</span>
+    <span>Artisan Bakery</span>
+    <span class="dot">·</span>
+    <span>Small Plates</span>
+    <span class="dot">·</span>
+    <span>Quiet Tables</span>
+    <span class="dot">·</span>
+    <span>Specialty Coffee</span>
+    <span class="dot">·</span>
+    <span>Artisan Bakery</span>
+    <span class="dot">·</span>
+    <span>Small Plates</span>
+  </div>
+
+  <!-- MENU -->
+  <section class="section menu" id="menu">
+    <div class="section__header">
+      <p class="section__label">What we serve</p>
+      <h2 class="section__title">The Menu</h2>
+    </div>
+
+    <div class="menu__tabs">
+      <button class="tab active" data-tab="coffee">Coffee</button>
+      <button class="tab" data-tab="food">Food</button>
+      <button class="tab" data-tab="cold">Cold Drinks</button>
+    </div>
+
+    <!-- Coffee Tab -->
+    <div class="menu__panel active" id="tab-coffee">
+      <div class="menu__list">
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Espresso</span>
+            <span class="menu__item-desc">Double shot, dark roast</span>
+          </div>
+          <span class="menu__item-price">₹180</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Flat White</span>
+            <span class="menu__item-desc">Ristretto shots, velvety micro-foam</span>
+          </div>
+          <span class="menu__item-price">₹260</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Cortado</span>
+            <span class="menu__item-desc">Equal parts espresso &amp; steamed milk</span>
+          </div>
+          <span class="menu__item-price">₹240</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Pour Over</span>
+            <span class="menu__item-desc">Single origin, filter method</span>
+          </div>
+          <span class="menu__item-price">₹320</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Cappuccino</span>
+            <span class="menu__item-desc">Classic, dry or wet on request</span>
+          </div>
+          <span class="menu__item-price">₹250</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Café au Lait</span>
+            <span class="menu__item-desc">Brewed coffee &amp; steamed whole milk</span>
+          </div>
+          <span class="menu__item-price">₹230</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Food Tab -->
+    <div class="menu__panel" id="tab-food">
+      <div class="menu__list">
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Avocado Toast</span>
+            <span class="menu__item-desc">Sourdough, chilli flakes, lemon zest</span>
+          </div>
+          <span class="menu__item-price">₹380</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Almond Croissant</span>
+            <span class="menu__item-desc">Butter-laminated, frangipane filled</span>
+          </div>
+          <span class="menu__item-price">₹220</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Smoked Hummus Bowl</span>
+            <span class="menu__item-desc">Za'atar, olive oil, pita wedges</span>
+          </div>
+          <span class="menu__item-price">₹350</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Egg &amp; Gruyère Tart</span>
+            <span class="menu__item-desc">Shortcrust pastry, seasonal herbs</span>
+          </div>
+          <span class="menu__item-price">₹310</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Banana Bread</span>
+            <span class="menu__item-desc">Dark chocolate chips, walnut crust</span>
+          </div>
+          <span class="menu__item-price">₹190</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cold Drinks Tab -->
+    <div class="menu__panel" id="tab-cold">
+      <div class="menu__list">
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Cold Brew</span>
+            <span class="menu__item-desc">18-hour steep, served over ice</span>
+          </div>
+          <span class="menu__item-price">₹290</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Iced Matcha Latte</span>
+            <span class="menu__item-desc">Ceremonial grade, oat milk</span>
+          </div>
+          <span class="menu__item-price">₹310</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Sparkling Lemonade</span>
+            <span class="menu__item-desc">House-made, rosemary infused</span>
+          </div>
+          <span class="menu__item-price">₹220</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-left">
+            <span class="menu__item-name">Tonic Espresso</span>
+            <span class="menu__item-desc">Espresso pulled over chilled tonic</span>
+          </div>
+          <span class="menu__item-price">₹280</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery">
+    <div class="section__header">
+      <p class="section__label">The space</p>
+      <h2 class="section__title">Gallery</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall" style="background-color:#2a2a28">
+        <div class="gallery__placeholder">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="22" r="10" stroke="#C8A96E" stroke-width="1.5"/>
+            <path d="M20 45c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="#C8A96E" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Interior</span>
+        </div>
+      </div>
+      <div class="gallery__item" style="background-color:#1c1c1a">
+        <div class="gallery__placeholder">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="28" width="24" height="16" rx="2" stroke="#C8A96E" stroke-width="1.5"/>
+            <path d="M24 28v-4a6 6 0 0 1 12 0v4" stroke="#C8A96E" stroke-width="1.5"/>
+            <circle cx="30" cy="36" r="2" fill="#C8A96E"/>
+          </svg>
+          <span>Espresso Bar</span>
+        </div>
+      </div>
+      <div class="gallery__item" style="background-color:#333330">
+        <div class="gallery__placeholder">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 38c0-5.523 4.477-10 10-10s10 4.477 10 10H20Z" stroke="#C8A96E" stroke-width="1.5"/>
+            <rect x="15" y="38" width="30" height="4" rx="1" stroke="#C8A96E" stroke-width="1.5"/>
+            <path d="M30 22v6M26 24l4-2 4 2" stroke="#C8A96E" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Pour Over Station</span>
+        </div>
+      </div>
+      <div class="gallery__item gallery__item--wide" style="background-color:#222220">
+        <div class="gallery__placeholder">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="18" width="36" height="28" rx="2" stroke="#C8A96E" stroke-width="1.5"/>
+            <path d="M12 26h36M20 18v8M40 18v8" stroke="#C8A96E" stroke-width="1.5"/>
+          </svg>
+          <span>Seating Area</span>
+        </div>
+      </div>
+      <div class="gallery__item" style="background-color:#282826">
+        <div class="gallery__placeholder">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="12" stroke="#C8A96E" stroke-width="1.5"/>
+            <path d="M24 30h12M30 24v12" stroke="#C8A96E" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Pastry Counter</span>
+        </div>
+      </div>
+    </div>
+    <p class="gallery__note">Replace placeholder tiles with your own photographs</p>
+  </section>
+
+  <!-- RESERVATIONS -->
+  <section class="section reserve" id="reserve">
+    <div class="reserve__inner">
+      <div class="reserve__info">
+        <p class="section__label">Book a table</p>
+        <h2 class="section__title">Reserve</h2>
+        <p class="reserve__text">
+          We hold tables for up to 15 minutes past your reservation time.
+          For parties of 8 or more, please call us directly.
+        </p>
+        <div class="reserve__contact">
+          <div>
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 98765 43210</span>
+          </div>
+          <div>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">hello@greystonecafe.in</span>
+          </div>
+          <div>
+            <span class="contact-label">Address</span>
+            <span class="contact-value">14 Colaba Lane, Mumbai 400001</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="reserve__form" id="reserveForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Time</label>
+            <select id="time" name="time" required>
+              <option value="">Select time</option>
+              <option>07:00</option><option>07:30</option>
+              <option>08:00</option><option>08:30</option>
+              <option>09:00</option><option>09:30</option>
+              <option>10:00</option><option>10:30</option>
+              <option>11:00</option><option>12:00</option>
+              <option>13:00</option><option>14:00</option>
+              <option>15:00</option><option>16:00</option>
+              <option>17:00</option><option>18:00</option>
+              <option>19:00</option><option>20:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="">Select</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option>
+              <option>7</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" />
+          </div>
+        </div>
+        <div class="form-group form-group--full">
+          <label for="notes">Special Requests</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Dietary needs, occasion, seating preference…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+        <div class="form__success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#C8A96E" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#C8A96E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Reservation request sent. We'll confirm within 2 hours.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__logo">Greystone</span>
+        <p>A minimal café for quiet minds.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve">Reserve</a>
+      </div>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 Greystone Café. All rights reserved.</span>
+      <span>Mumbai, India</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
